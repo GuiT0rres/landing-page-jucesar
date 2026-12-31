@@ -191,7 +191,7 @@
     });
 
     const desktopMedia = window.matchMedia('(min-width: 54rem)');
-    desktopMedia.addEventListener('change', (event) => {
+    desktopMedia.addEventListener?.('change', (event) => {
       if (event.matches) setOpen(false);
     });
   }
@@ -486,6 +486,7 @@
 
     viewport.addEventListener('pointerup', endDrag);
     viewport.addEventListener('pointercancel', endDrag);
+    viewport.addEventListener('lostpointercapture', endDrag);
 
     // Estado inicial respeitando ?projeto= na URL (sem reescrever a URL à toa)
     activateTab(activeProjectKey, {

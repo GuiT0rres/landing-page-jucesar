@@ -263,6 +263,7 @@ main:focus:not(:focus-visible) {
   align-items: center;
   justify-content: center;
   gap: 0.625rem;
+  max-width: 100%;
   min-height: 2.75rem; /* 44px touch target mínimo */
   padding: 0.75rem 1.375rem;
   border-radius: var(--radius-pill);
@@ -282,6 +283,13 @@ main:focus:not(:focus-visible) {
 
 .btn:active {
   transform: scale(0.97);
+}
+
+@media (max-width: 24rem) {
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
 }
 
 .btn-sm {
@@ -1060,6 +1068,7 @@ main:focus:not(:focus-visible) {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  -webkit-touch-callout: none;
   border-radius: var(--radius-xl);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);

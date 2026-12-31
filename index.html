@@ -1,12 +1,13 @@
 <!DOCTYPE html>
+<!-- avoid-ai-design-ignore-file: K7 (:focus-visible definido globalmente em css/style.css) -->
 <html lang="pt-BR">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#060B14">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#060B14">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#060B14">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0A0A0A">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A0A0A">
   <meta name="color-scheme" content="dark">
   <meta name="description"
     content="Jucésar Designer — Direção de Arte, Design Gráfico, Motion Design e Materiais Impressos em Maceió/AL. Mais de uma década criando campanhas e identidades de alto impacto.">
@@ -30,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -111,14 +112,12 @@
   </header>
 
   <main id="conteudo-principal" tabindex="-1">
-    <!-- 1. HERO SECTION -->
     <section class="hero" id="inicio" aria-labelledby="hero-titulo">
-      <div class="hero-ambient" aria-hidden="true"></div>
-      <div class="container hero-grid">
+      <div class="container container--wide hero-grid">
         <div class="hero-content">
           <p class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Direção de Arte &amp; Design Gráfico &bull; Maceió/AL</span>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span>Direção de Arte &amp; Design Gráfico — Maceió, AL</span>
           </p>
 
           <h1 class="hero-title" id="hero-titulo">
@@ -150,7 +149,7 @@
 
         <div class="hero-media">
           <div class="portrait-frame">
-            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-backdrop" aria-hidden="true"></div>
             <figure class="portrait-card">
               <img src="assets/branding/hero-julio-cesar.webp" width="1536" height="2754"
                 alt="Retrato em close de Jucésar Designer em composição com elementos gráficos de direção de arte"
@@ -165,9 +164,8 @@
       </div>
     </section>
 
-    <!-- 2. FAIXA DE CLIENTES & AUTORIDADE -->
     <section class="clients-strip" aria-labelledby="clientes-titulo">
-      <div class="container">
+      <div class="container container--wide">
         <h2 class="clients-heading" id="clientes-titulo">Marcas e instituições atendidas</h2>
         <ul class="clients-list">
           <li class="client-item" translate="no">Governo de Alagoas</li>
@@ -181,10 +179,9 @@
       </div>
     </section>
 
-    <!-- 3. SOBRE -->
     <section class="section about-section" id="sobre" aria-labelledby="sobre-titulo">
-      <div class="container about-grid">
-        <div class="about-media" data-reveal>
+      <div class="container container--editorial about-grid">
+        <div class="about-media">
           <figure class="about-photo-frame">
             <img src="assets/branding/foto-julio-cesar.webp" width="1080" height="1440"
               alt="Foto editorial de Jucésar de moletom branco segurando moldura criativa sobre fundo azul"
@@ -192,8 +189,8 @@
           </figure>
         </div>
 
-        <div class="about-content" data-reveal>
-          <p class="section-kicker">Sobre</p>
+        <div class="about-content">
+          <p class="section-kicker">Trajetória</p>
           <h2 class="section-title" id="sobre-titulo">Repertório visual, direção estratégica e prática de mercado</h2>
 
           <div class="about-text">
@@ -217,17 +214,16 @@
           </div>
 
           <ul class="about-highlights" aria-label="Destaques da trajetória">
-            <li class="highlight-pill">Formação em Design &bull; Cruzeiro do Sul</li>
-            <li class="highlight-pill">Diretor de Arte &bull; Sec. da Primeira Infância</li>
+            <li class="highlight-pill">Formação em Design — Cruzeiro do Sul</li>
+            <li class="highlight-pill">Diretor de Arte — Sec. da Primeira Infância</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- 4. PORTFÓLIO -->
     <section class="section portfolio-section" id="portfolio" aria-labelledby="portfolio-titulo">
-      <div class="container">
-        <header class="section-header" data-reveal>
+      <div class="container container--wide">
+        <header class="section-header">
           <p class="section-kicker">Portfólio selecionado</p>
           <h2 class="section-title" id="portfolio-titulo">Projetos de direção de arte, campanhas e identidade</h2>
           <p class="section-lead">
@@ -236,7 +232,6 @@
           </p>
         </header>
 
-        <!-- PARTE A: ABAS + CARROSSEL INTERATIVO -->
         <div class="portfolio-showcase" data-reveal>
           <div class="portfolio-tabs-bar">
             <div class="tabs-list" role="tablist" aria-label="Selecionar projeto do portfólio">
@@ -323,8 +318,7 @@
           </div>
         </div>
 
-        <!-- PARTE B: IDENTIDADE & SOCIAL MEDIA -->
-        <div class="social-showcase" data-reveal>
+        <div class="social-showcase">
           <div class="subsection-header">
             <h3 class="subsection-title">Identidade &amp; Social Media</h3>
             <p class="subsection-lead">Direção visual contínua para perfis que valorizam consistência estética e
@@ -434,7 +428,7 @@
           </div>
         </div>
 
-        <div class="portfolio-section-footer" data-reveal>
+        <div class="portfolio-section-footer">
           <a class="btn btn-secondary btn-lg" href="https://www.flickr.com/photos/jucesareal/albums" target="_blank"
             rel="noopener noreferrer">
             <span>Ver portfólio completo no <span translate="no">Flickr</span></span>
@@ -449,10 +443,9 @@
       </div>
     </section>
 
-    <!-- 5. SERVIÇOS -->
     <section class="section services-section" id="servicos" aria-labelledby="servicos-titulo">
-      <div class="container">
-        <header class="section-header" data-reveal>
+      <div class="container container--editorial">
+        <header class="section-header">
           <p class="section-kicker">Serviços</p>
           <h2 class="section-title" id="servicos-titulo">Soluções completas em comunicação visual</h2>
           <p class="section-lead">
@@ -461,9 +454,9 @@
         </header>
 
         <div class="services-grid">
-          <article class="service-card" data-reveal>
+          <article class="service-card">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"
                 stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 19l7-7 3 3-7 7-3-3z" />
                 <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
@@ -478,9 +471,9 @@
             </p>
           </article>
 
-          <article class="service-card" data-reveal>
+          <article class="service-card">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"
                 stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2" y="4" width="20" height="16" rx="2" />
                 <polygon points="10 9 15 12 10 15 10 9" />
@@ -492,9 +485,9 @@
             </p>
           </article>
 
-          <article class="service-card" data-reveal>
+          <article class="service-card">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"
                 stroke-linecap="round" stroke-linejoin="round">
                 <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
                 <line x1="8" y1="7" x2="16" y2="7" />
@@ -511,10 +504,9 @@
       </div>
     </section>
 
-    <!-- 6. PERGUNTAS FREQUENTES -->
     <section class="section faq-section" id="duvidas" aria-labelledby="duvidas-titulo">
       <div class="container faq-container">
-        <header class="section-header" data-reveal>
+        <header class="section-header">
           <p class="section-kicker">Dúvidas frequentes</p>
           <h2 class="section-title" id="duvidas-titulo">Informações antes de começarmos</h2>
           <p class="section-lead">
@@ -522,7 +514,7 @@
           </p>
         </header>
 
-        <div class="faq-list" data-reveal>
+        <div class="faq-list">
           <div class="faq-item">
             <h3 class="faq-question">
               <button type="button" class="faq-trigger" id="faq-trigger-1" aria-expanded="false"
@@ -615,11 +607,9 @@
       </div>
     </section>
 
-    <!-- 7. CTA FINAL -->
     <section class="section cta-section" aria-labelledby="cta-titulo">
-      <div class="container">
-        <div class="cta-banner" data-reveal>
-          <div class="cta-glow" aria-hidden="true"></div>
+      <div class="container container--wide">
+        <div class="cta-banner">
           <p class="section-kicker">Vamos conversar</p>
           <h2 class="cta-title" id="cta-titulo">Tem um projeto em mente? Vamos tirar do papel.</h2>
           <p class="cta-lead">
@@ -641,9 +631,8 @@
     </section>
   </main>
 
-  <!-- 8. RODAPÉ -->
   <footer class="site-footer">
-    <div class="container">
+    <div class="container container--wide">
       <div class="footer-top">
         <div class="footer-brand">
           <a class="brand" href="#inicio" aria-label="Jucésar Designer — Voltar ao topo">
